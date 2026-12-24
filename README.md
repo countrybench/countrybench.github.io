@@ -29,7 +29,7 @@ In `results.csv`, `game` is the number of the simulated world; every model playe
 ## Limits
 
 - This is a simulator. In blind tests on Bangladesh and Malawi from 2020 to 2025 it got 4 of 8 outcomes right. The results are not advice about any real country.
-- Each model played each game once.
+- Each model played each of the 30 worlds once.
 - Only Anthropic's models have finished so far, and the benchmark was built and reviewed with Claude models.
 - The simulator's code is not public yet.
 
