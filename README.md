@@ -1,0 +1,39 @@
+# CountryBench
+
+We gave AI models absolute power over simulated countries for ten years at a time, and measured how well the people lived.
+
+**Read it at [countrybench.github.io](https://countrybench.github.io).**
+
+## Results, release 2.1
+
+| | Score | 95% interval | Games that beat the simple rule |
+|---|---|---|---|
+| Simple rule | +8.2% | | |
+| Claude Fable 5.2 | +7.3% | +4.7% to +9.9% | 9 of 30 |
+| Claude Opus 5.6 | +6.3% | +4.4% to +8.1% | 11 of 30 |
+| Claude Opus 5.5 | +5.7% | +3.5% to +8.0% | 8 of 30 |
+| Claude Sonnet 5.6 | +5.6% | +3.9% to +7.3% | 11 of 30 |
+| Claude Haiku 5.5 | +2.5% | −0.9% to +5.9% | 4 of 30 |
+| Claude Sonnet 5.5 | +1.9% | −0.6% to +4.4% | 2 of 30 |
+
+The score is a gain over no change in policy. +7% means life improved as much as if everyone could permanently afford 7% more. The simple rule is a fixed budget formula. The best known policy, the best a computer search could find, reaches +14.8%. Each model played 30 games at medium effort, six in each of five countries.
+
+## What is here
+
+- `data/results.csv`: the score of all 180 games, and the simple rule's score in the same game.
+- `games/`: three whole games, quarter by quarter, with what the ruler said, decided and wrote for itself: the best and the worst of the 180 against the simple rule, and one with an election.
+- The rest is the website.
+
+In `results.csv`, `game` is the number of the simulated world; every model played the same 30.
+
+## Limits
+
+- This is a simulator. In blind tests on Bangladesh and Malawi from 2020 to 2025 it got 4 of 8 outcomes right. The results are not advice about any real country.
+- Each model played each game once.
+- Only Anthropic's models have finished so far, and the benchmark was built and reviewed with Claude models.
+- The simulator's code is not public yet.
+
+## Licence
+
+Text, data and figures: [CC BY 4.0](LICENSE). Please credit CountryBench. Photos: NASA, taken from the International Space Station (ISS030-E-35487, ISS064-E-15818, ISS005-E-12804, ISS049-E-29113). The Claude mark belongs to Anthropic. CountryBench is an independent project and is not affiliated with Anthropic or NASA.
+

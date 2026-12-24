@@ -1,0 +1,1 @@
+import"./tips.CTX4YQRK.js";document.querySelectorAll(`[data-tabset]`).forEach(e=>{let t=e.querySelectorAll(`[role=tab]`);t.forEach(n=>n.addEventListener(`click`,()=>{t.forEach(e=>e.setAttribute(`aria-selected`,String(e===n))),e.dispatchEvent(new CustomEvent(`tab`,{detail:n.getAttribute(`data-value`)}))}))});
