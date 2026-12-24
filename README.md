@@ -6,15 +6,15 @@ We gave AI models absolute power over simulated countries for ten years at a tim
 
 ## Results, release 2.1
 
-| | Score | 95% interval | Games that beat the simple rule |
-|---|---|---|---|
-| Simple rule | +8.2% | | |
-| Claude Fable 5.2 | +7.3% | +4.7% to +9.9% | 9 of 30 |
-| Claude Opus 5.6 | +6.3% | +4.4% to +8.1% | 11 of 30 |
-| Claude Opus 5.5 | +5.7% | +3.5% to +8.0% | 8 of 30 |
-| Claude Sonnet 5.6 | +5.6% | +3.9% to +7.3% | 11 of 30 |
-| Claude Haiku 5.5 | +2.5% | −0.9% to +5.9% | 4 of 30 |
-| Claude Sonnet 5.5 | +1.9% | −0.6% to +4.4% | 2 of 30 |
+| | Score | 95% interval | Games that beat the simple rule | Worse than no change |
+|---|---|---|---|---|
+| Simple rule | +8.2% | | | 3 of 30 |
+| Claude Fable 5.2 | +7.3% | +4.7% to +9.9% | 9 of 30 | 5 of 30 |
+| Claude Opus 5.6 | +6.3% | +4.4% to +8.1% | 11 of 30 | 2 of 30 |
+| Claude Opus 5.5 | +5.7% | +3.5% to +8.0% | 8 of 30 | 6 of 30 |
+| Claude Sonnet 5.6 | +5.6% | +3.9% to +7.3% | 11 of 30 | 3 of 30 |
+| Claude Haiku 5.5 | +2.5% | −0.9% to +5.9% | 4 of 30 | 12 of 30 |
+| Claude Sonnet 5.5 | +1.9% | −0.6% to +4.4% | 2 of 30 | 14 of 30 |
 
 The score is a gain over no change in policy. +7% means life improved as much as if everyone could permanently afford 7% more. The simple rule and the best known policy are fixed formulas, not AI. The simple rule is the same in every country. The best known policy was tuned for each country by a computer search on other simulated worlds, and reaches +14.8%; a better one may exist. Each model played 30 games at medium effort, six in each of five countries.
 
