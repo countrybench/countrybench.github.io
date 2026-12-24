@@ -21,7 +21,7 @@ The score is a gain over no change in policy. +7% means life improved as much as
 ## What is here
 
 - `data/results.csv`: the score of all 180 games, and the simple rule's score in the same game.
-- `games/`: three whole games, quarter by quarter, with what the ruler said, decided and wrote for itself: the best and the worst of the 180 against the simple rule, and one with an election.
+- `games/`: three whole games, quarter by quarter, with the ruler’s statements to the country, its decisions and its own reading of the situation: the best and the worst of the 180 against the simple rule, and one with an election.
 - The rest is the website.
 
 In `results.csv`, `game` is the number of the simulated world; every model played the same 30.
