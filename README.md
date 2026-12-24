@@ -16,7 +16,7 @@ We gave AI models absolute power over simulated countries for ten years at a tim
 | Claude Haiku 5.5 | +2.5% | −0.9% to +5.9% | 4 of 30 |
 | Claude Sonnet 5.5 | +1.9% | −0.6% to +4.4% | 2 of 30 |
 
-The score is a gain over no change in policy. +7% means life improved as much as if everyone could permanently afford 7% more. The simple rule is a fixed budget formula. The best known policy, the best a computer search could find, reaches +14.8%. Each model played 30 games at medium effort, six in each of five countries.
+The score is a gain over no change in policy. +7% means life improved as much as if everyone could permanently afford 7% more. The simple rule and the best known policy are fixed formulas, not AI. The simple rule is the same in every country. The best known policy was tuned for each country by a computer search on other simulated worlds, and reaches +14.8%; a better one may exist. Each model played 30 games at medium effort, six in each of five countries.
 
 ## What is here
 
