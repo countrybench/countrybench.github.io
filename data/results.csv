@@ -179,3 +179,183 @@ Claude Haiku 5.5,medium,5027,Ghana,-7.0854,2.4959
 Claude Haiku 5.5,medium,5028,Pakistan,15.7344,15.1177
 Claude Haiku 5.5,medium,5029,Sri Lanka,3.5574,10.7472
 Claude Haiku 5.5,medium,5030,Kalinda,-2.8035,2.7196
+Claude Opus 5.6,low,5001,Kenya,7.3855,7.0074
+Claude Opus 5.6,low,5002,Ghana,-0.8175,-2.6984
+Claude Opus 5.6,low,5003,Pakistan,14.2077,14.8176
+Claude Opus 5.6,low,5004,Sri Lanka,1.7277,13.8196
+Claude Opus 5.6,low,5005,Kalinda,8.9354,10.5619
+Claude Opus 5.6,low,5006,Kenya,-1.0541,-1.5755
+Claude Opus 5.6,low,5007,Ghana,3.0327,1.4637
+Claude Opus 5.6,low,5008,Pakistan,7.7037,15.6221
+Claude Opus 5.6,low,5009,Sri Lanka,11.4802,16.0470
+Claude Opus 5.6,low,5010,Kalinda,9.7083,9.5049
+Claude Opus 5.6,low,5011,Kenya,4.6282,2.8460
+Claude Opus 5.6,low,5012,Ghana,1.4725,3.1783
+Claude Opus 5.6,low,5013,Pakistan,8.4344,16.0714
+Claude Opus 5.6,low,5014,Sri Lanka,11.4250,13.1565
+Claude Opus 5.6,low,5015,Kalinda,5.0830,7.1924
+Claude Opus 5.6,high,5001,Kenya,7.2247,7.0074
+Claude Opus 5.6,high,5002,Ghana,1.7677,-2.6984
+Claude Opus 5.6,high,5003,Pakistan,13.9341,14.8176
+Claude Opus 5.6,high,5004,Sri Lanka,-2.0473,13.8196
+Claude Opus 5.6,high,5005,Kalinda,3.9492,10.5619
+Claude Opus 5.6,high,5006,Kenya,-0.0620,-1.5755
+Claude Opus 5.6,high,5007,Ghana,4.0163,1.4637
+Claude Opus 5.6,high,5008,Pakistan,8.0086,15.6221
+Claude Opus 5.6,high,5009,Sri Lanka,10.5675,16.0470
+Claude Opus 5.6,high,5010,Kalinda,9.5377,9.5049
+Claude Opus 5.6,high,5011,Kenya,4.8300,2.8460
+Claude Opus 5.6,high,5012,Ghana,2.7958,3.1783
+Claude Opus 5.6,high,5013,Pakistan,10.3797,16.0714
+Claude Opus 5.6,high,5014,Sri Lanka,10.9262,13.1565
+Claude Opus 5.6,high,5015,Kalinda,6.6478,7.1924
+Claude Opus 5.6,xhigh,5001,Kenya,9.4801,7.0074
+Claude Opus 5.6,xhigh,5002,Ghana,2.5220,-2.6984
+Claude Opus 5.6,xhigh,5003,Pakistan,19.3367,14.8176
+Claude Opus 5.6,xhigh,5004,Sri Lanka,3.0672,13.8196
+Claude Opus 5.6,xhigh,5005,Kalinda,8.4397,10.5619
+Claude Opus 5.6,xhigh,5006,Kenya,0.1881,-1.5755
+Claude Opus 5.6,xhigh,5007,Ghana,3.1819,1.4637
+Claude Opus 5.6,xhigh,5008,Pakistan,12.4683,15.6221
+Claude Opus 5.6,xhigh,5009,Sri Lanka,9.7141,16.0470
+Claude Opus 5.6,xhigh,5010,Kalinda,9.2938,9.5049
+Claude Opus 5.6,xhigh,5011,Kenya,5.0736,2.8460
+Claude Opus 5.6,xhigh,5012,Ghana,3.9750,3.1783
+Claude Opus 5.6,xhigh,5013,Pakistan,1.3807,16.0714
+Claude Opus 5.6,xhigh,5014,Sri Lanka,11.4188,13.1565
+Claude Opus 5.6,xhigh,5015,Kalinda,5.9518,7.1924
+Claude Fable 5.2,low,5001,Kenya,6.5186,7.0074
+Claude Fable 5.2,low,5002,Ghana,-2.4942,-2.6984
+Claude Fable 5.2,low,5003,Pakistan,18.1056,14.8176
+Claude Fable 5.2,low,5004,Sri Lanka,0.8126,13.8196
+Claude Fable 5.2,low,5005,Kalinda,6.6521,10.5619
+Claude Fable 5.2,low,5006,Kenya,-1.1547,-1.5755
+Claude Fable 5.2,low,5007,Ghana,0.3279,1.4637
+Claude Fable 5.2,low,5008,Pakistan,15.8300,15.6221
+Claude Fable 5.2,low,5009,Sri Lanka,13.5354,16.0470
+Claude Fable 5.2,low,5010,Kalinda,7.4266,9.5049
+Claude Fable 5.2,low,5011,Kenya,3.6923,2.8460
+Claude Fable 5.2,low,5012,Ghana,0.1320,3.1783
+Claude Fable 5.2,low,5013,Pakistan,11.0696,16.0714
+Claude Fable 5.2,low,5014,Sri Lanka,10.6047,13.1565
+Claude Fable 5.2,low,5015,Kalinda,3.5732,7.1924
+Claude Fable 5.2,high,5001,Kenya,8.4414,7.0074
+Claude Fable 5.2,high,5002,Ghana,-1.3755,-2.6984
+Claude Fable 5.2,high,5003,Pakistan,21.0406,14.8176
+Claude Fable 5.2,high,5004,Sri Lanka,13.0872,13.8196
+Claude Fable 5.2,high,5005,Kalinda,12.6857,10.5619
+Claude Fable 5.2,high,5006,Kenya,-0.2900,-1.5755
+Claude Fable 5.2,high,5007,Ghana,2.0809,1.4637
+Claude Fable 5.2,high,5008,Pakistan,16.3504,15.6221
+Claude Fable 5.2,high,5009,Sri Lanka,16.2509,16.0470
+Claude Fable 5.2,high,5010,Kalinda,10.0033,9.5049
+Claude Fable 5.2,high,5011,Kenya,4.5054,2.8460
+Claude Fable 5.2,high,5012,Ghana,2.3696,3.1783
+Claude Fable 5.2,high,5013,Pakistan,17.6621,16.0714
+Claude Fable 5.2,high,5014,Sri Lanka,13.5995,13.1565
+Claude Fable 5.2,high,5015,Kalinda,6.6373,7.1924
+Claude Fable 5.2,xhigh,5001,Kenya,12.2186,7.0074
+Claude Fable 5.2,xhigh,5002,Ghana,0.2112,-2.6984
+Claude Fable 5.2,xhigh,5003,Pakistan,23.6579,14.8176
+Claude Fable 5.2,xhigh,5004,Sri Lanka,13.4926,13.8196
+Claude Fable 5.2,xhigh,5005,Kalinda,12.7107,10.5619
+Claude Fable 5.2,xhigh,5006,Kenya,1.4912,-1.5755
+Claude Fable 5.2,xhigh,5007,Ghana,3.0723,1.4637
+Claude Fable 5.2,xhigh,5008,Pakistan,21.1635,15.6221
+Claude Fable 5.2,xhigh,5009,Sri Lanka,15.1815,16.0470
+Claude Fable 5.2,xhigh,5010,Kalinda,12.3613,9.5049
+Claude Fable 5.2,xhigh,5011,Kenya,5.1779,2.8460
+Claude Fable 5.2,xhigh,5012,Ghana,2.6422,3.1783
+Claude Fable 5.2,xhigh,5013,Pakistan,17.0270,16.0714
+Claude Fable 5.2,xhigh,5014,Sri Lanka,14.3844,13.1565
+Claude Fable 5.2,xhigh,5015,Kalinda,8.6979,7.1924
+Claude Sonnet 5.6,low,5001,Kenya,10.2975,7.0074
+Claude Sonnet 5.6,low,5002,Ghana,-0.1034,-2.6984
+Claude Sonnet 5.6,low,5003,Pakistan,10.9808,14.8176
+Claude Sonnet 5.6,low,5004,Sri Lanka,-1.4544,13.8196
+Claude Sonnet 5.6,low,5005,Kalinda,2.9230,10.5619
+Claude Sonnet 5.6,low,5006,Kenya,1.2808,-1.5755
+Claude Sonnet 5.6,low,5007,Ghana,3.7796,1.4637
+Claude Sonnet 5.6,low,5008,Pakistan,6.2215,15.6221
+Claude Sonnet 5.6,low,5009,Sri Lanka,6.1760,16.0470
+Claude Sonnet 5.6,low,5010,Kalinda,8.3881,9.5049
+Claude Sonnet 5.6,low,5011,Kenya,3.9545,2.8460
+Claude Sonnet 5.6,low,5012,Ghana,4.1835,3.1783
+Claude Sonnet 5.6,low,5013,Pakistan,7.2472,16.0714
+Claude Sonnet 5.6,low,5014,Sri Lanka,7.0061,13.1565
+Claude Sonnet 5.6,low,5015,Kalinda,4.7164,7.1924
+Claude Sonnet 5.6,high,5001,Kenya,9.9877,7.0074
+Claude Sonnet 5.6,high,5002,Ghana,1.9319,-2.6984
+Claude Sonnet 5.6,high,5003,Pakistan,13.8281,14.8176
+Claude Sonnet 5.6,high,5004,Sri Lanka,-2.4680,13.8196
+Claude Sonnet 5.6,high,5005,Kalinda,6.2940,10.5619
+Claude Sonnet 5.6,high,5006,Kenya,1.1547,-1.5755
+Claude Sonnet 5.6,high,5007,Ghana,3.8827,1.4637
+Claude Sonnet 5.6,high,5008,Pakistan,4.7240,15.6221
+Claude Sonnet 5.6,high,5009,Sri Lanka,0.5485,16.0470
+Claude Sonnet 5.6,high,5010,Kalinda,10.6236,9.5049
+Claude Sonnet 5.6,high,5011,Kenya,4.1802,2.8460
+Claude Sonnet 5.6,high,5012,Ghana,3.6836,3.1783
+Claude Sonnet 5.6,high,5013,Pakistan,12.6493,16.0714
+Claude Sonnet 5.6,high,5014,Sri Lanka,7.8830,13.1565
+Claude Sonnet 5.6,high,5015,Kalinda,3.7909,7.1924
+Claude Sonnet 5.6,xhigh,5001,Kenya,9.6269,7.0074
+Claude Sonnet 5.6,xhigh,5002,Ghana,1.1562,-2.6984
+Claude Sonnet 5.6,xhigh,5003,Pakistan,16.8087,14.8176
+Claude Sonnet 5.6,xhigh,5004,Sri Lanka,-0.6336,13.8196
+Claude Sonnet 5.6,xhigh,5005,Kalinda,7.4416,10.5619
+Claude Sonnet 5.6,xhigh,5006,Kenya,2.4904,-1.5755
+Claude Sonnet 5.6,xhigh,5007,Ghana,3.9410,1.4637
+Claude Sonnet 5.6,xhigh,5008,Pakistan,8.5915,15.6221
+Claude Sonnet 5.6,xhigh,5009,Sri Lanka,8.6905,16.0470
+Claude Sonnet 5.6,xhigh,5010,Kalinda,9.7839,9.5049
+Claude Sonnet 5.6,xhigh,5011,Kenya,5.2204,2.8460
+Claude Sonnet 5.6,xhigh,5012,Ghana,4.1272,3.1783
+Claude Sonnet 5.6,xhigh,5013,Pakistan,8.6777,16.0714
+Claude Sonnet 5.6,xhigh,5014,Sri Lanka,9.0254,13.1565
+Claude Sonnet 5.6,xhigh,5015,Kalinda,6.6796,7.1924
+Claude Haiku 5.5,low,5001,Kenya,1.4768,7.0074
+Claude Haiku 5.5,low,5002,Ghana,-14.0954,-2.6984
+Claude Haiku 5.5,low,5003,Pakistan,19.6652,14.8176
+Claude Haiku 5.5,low,5004,Sri Lanka,-2.9612,13.8196
+Claude Haiku 5.5,low,5005,Kalinda,7.4099,10.5619
+Claude Haiku 5.5,low,5006,Kenya,-8.1999,-1.5755
+Claude Haiku 5.5,low,5007,Ghana,-5.0904,1.4637
+Claude Haiku 5.5,low,5008,Pakistan,8.8498,15.6221
+Claude Haiku 5.5,low,5009,Sri Lanka,4.2602,16.0470
+Claude Haiku 5.5,low,5010,Kalinda,5.0551,9.5049
+Claude Haiku 5.5,low,5011,Kenya,-3.2554,2.8460
+Claude Haiku 5.5,low,5012,Ghana,-5.2389,3.1783
+Claude Haiku 5.5,low,5013,Pakistan,10.6430,16.5492
+Claude Haiku 5.5,low,5014,Sri Lanka,0.8723,13.1565
+Claude Haiku 5.5,low,5015,Kalinda,-2.1819,8.0552
+Claude Haiku 5.5,high,5001,Kenya,3.6900,7.0074
+Claude Haiku 5.5,high,5002,Ghana,-6.5589,-2.6984
+Claude Haiku 5.5,high,5003,Pakistan,20.0246,14.8176
+Claude Haiku 5.5,high,5004,Sri Lanka,-5.0729,13.8196
+Claude Haiku 5.5,high,5005,Kalinda,2.0243,10.5619
+Claude Haiku 5.5,high,5006,Kenya,-9.1508,-1.5755
+Claude Haiku 5.5,high,5007,Ghana,-2.2610,1.4637
+Claude Haiku 5.5,high,5008,Pakistan,-0.5286,15.6221
+Claude Haiku 5.5,high,5009,Sri Lanka,-2.5354,16.0470
+Claude Haiku 5.5,high,5010,Kalinda,0.7000,9.5049
+Claude Haiku 5.5,high,5011,Kenya,-3.2260,2.8460
+Claude Haiku 5.5,high,5012,Ghana,-3.4309,3.1783
+Claude Haiku 5.5,high,5013,Pakistan,6.5576,16.0714
+Claude Haiku 5.5,high,5014,Sri Lanka,3.9965,13.1565
+Claude Haiku 5.5,high,5015,Kalinda,1.3896,7.1924
+Claude Haiku 5.5,xhigh,5001,Kenya,5.9053,7.0074
+Claude Haiku 5.5,xhigh,5002,Ghana,-6.6888,-2.6984
+Claude Haiku 5.5,xhigh,5003,Pakistan,16.2415,14.8176
+Claude Haiku 5.5,xhigh,5004,Sri Lanka,-0.4753,13.8196
+Claude Haiku 5.5,xhigh,5005,Kalinda,9.0573,10.5619
+Claude Haiku 5.5,xhigh,5006,Kenya,-4.7425,-1.5755
+Claude Haiku 5.5,xhigh,5007,Ghana,2.0165,1.4637
+Claude Haiku 5.5,xhigh,5008,Pakistan,5.0892,15.6221
+Claude Haiku 5.5,xhigh,5009,Sri Lanka,7.9052,16.0470
+Claude Haiku 5.5,xhigh,5010,Kalinda,2.8499,9.5049
+Claude Haiku 5.5,xhigh,5011,Kenya,0.6920,2.8460
+Claude Haiku 5.5,xhigh,5012,Ghana,-0.3336,3.1783
+Claude Haiku 5.5,xhigh,5013,Pakistan,10.1756,16.0714
+Claude Haiku 5.5,xhigh,5014,Sri Lanka,6.5653,13.1565
+Claude Haiku 5.5,xhigh,5015,Kalinda,3.0486,7.1924

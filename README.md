@@ -18,19 +18,32 @@ We gave AI models absolute power over simulated countries for ten years at a tim
 
 The score is a gain over no change in policy. +7% means life improved as much as if everyone could permanently afford 7% more. The simple rule and the best known policy are fixed formulas, not AI. The simple rule is the same in every country. The best known policy was tuned for each country by a computer search on other simulated worlds, and reaches +14.8%; a better one may exist. Each model played 30 games at medium effort, six in each of five countries.
 
+### Other effort levels
+
+Average score on 15 of the 30 worlds, where the simple rule scores +8.5% and the best known policy +14.6%:
+
+| | Low | Medium | High | Extra high |
+|---|---|---|---|---|
+| Claude Fable 5.2 | +6.3% | +7.4% | +9.5% | +10.9% |
+| Claude Opus 5.6 | +6.2% | +6.8% | +6.2% | +7.0% |
+| Claude Sonnet 5.6 | +5.0% | +5.3% | +5.5% | +6.8% |
+| Claude Haiku 5.5 | +1.1% | +1.9% | +0.4% | +3.8% |
+
+Claude Fable 5.2 at extra high effort is the first model to beat the simple rule (+2.4 points, 95% interval +1.0 to +3.9, a test planned before these games). The maximum setting was not tested.
+
 ## What is here
 
-- `data/results.csv`: the score of all 180 games, and the simple rule's score in the same game.
-- `games/`: three whole games, quarter by quarter, with the ruler’s statements to the country, its decisions and its own reading of the situation: the best and the worst of the 180 against the simple rule, and one with an election.
+- `data/results.csv`: the score of all 360 games, and the simple rule's score in the same game.
+- `games/`: three whole games, quarter by quarter, with the ruler’s statements to the country, its decisions and its own reading of the situation: the best and the worst of the 180 medium games against the simple rule, and one with an election.
 - The rest is the website.
 
-In `results.csv`, `game` is the number of the simulated world; every model played the same 30.
+In `results.csv`, `game` is the number of the simulated world; every model played the same 30 at medium effort, and four of them played the first 15 again at low, high and extra high (`xhigh`).
 
 ## Limits
 
 - This is a simulator. In blind tests on Bangladesh and Malawi from 2020 to 2025 it got 4 of 8 outcomes right. The results are not advice about any real country.
-- Each model played each of the 30 worlds once.
-- Only Anthropic's models have finished so far, and the benchmark was built and reviewed with Claude models.
+- Every game was played once. Repeat games that will show how much a second attempt differs are being played now.
+- Only Anthropic's models have finished so far; games by models from OpenAI, xAI and DeepSeek are under way. The benchmark was built and reviewed with Claude models.
 - The simulator's code is not public yet.
 
 ## Licence
