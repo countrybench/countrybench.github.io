@@ -51,6 +51,7 @@ The level every model played, 30 games each. The best known policy scores +14.8%
 ## What is here
 
 - `data/results.csv`: the score of all 360 games, and the simple rule's score in the same game.
+- `data/repeat_games.csv`: ten worlds that Claude Fable 5.2 and Claude Opus 5.6 played a second time at medium effort. Only the first games count for the scores.
 - `games/`: three whole games, quarter by quarter, with the ruler’s statements to the country, its decisions and its own reading of the situation: the best and the worst of the 180 medium games against the simple rule, and one with an election.
 - The rest is the website.
 
@@ -59,7 +60,7 @@ In `results.csv`, `game` is the number of the simulated world; every model playe
 ## Limits
 
 - This is a simulator. In blind tests on Bangladesh and Malawi from 2020 to 2025 it got 4 of 8 outcomes right. The results are not advice about any real country.
-- Every game was played once. Repeat games that will show how much a second attempt differs are being played now.
+- Every score comes from a first attempt. In 20 repeat games, two plays of the same world ended 1.6 points apart on average and 5.1 at most; neither model's average over ten worlds moved by more than 0.4.
 - Only Anthropic's models have finished so far; games by models from OpenAI, xAI and DeepSeek are under way. The benchmark was built and reviewed with Claude models.
 - The simulator's code is not public yet.
 
